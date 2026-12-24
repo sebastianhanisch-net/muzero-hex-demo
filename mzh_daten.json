@@ -1,0 +1,9044 @@
+{
+ "abstimmung": {
+  "eroeffnungen": 100,
+  "sims": 512,
+  "seed": 500,
+  "verlauf": [
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 54.0,
+    "se": 1.54,
+    "uebernommen": true
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.3,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 51.5,
+    "se": 2.19,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.1,
+     "rave": 0.0125,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 50.5,
+    "se": 1.95,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.1,
+     "rave": 0.2,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 48.5,
+    "se": 1.66,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "gegen": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 50.5,
+    "se": 1.81,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "gegen": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 52.0,
+    "se": 1.87,
+    "uebernommen": true
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.03,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "gegen": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "punkte": 51.5,
+    "se": 1.81,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.2,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "gegen": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "punkte": 50.5,
+    "se": 2.07,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.1,
+     "rave": 0.025,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "gegen": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "punkte": 50.5,
+    "se": 1.67,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.1,
+     "rave": 0.1,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "gegen": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "punkte": 51.5,
+    "se": 1.81,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.35,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 48.0,
+    "se": 3.09,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 52.5,
+    "se": 3.13,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 1.0,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 42.5,
+    "se": 3.36,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 1.4,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 29.5,
+    "se": 3.26,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 4
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 45.5,
+    "se": 3.42,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 12
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 42.0,
+    "se": 3.16,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 52.5,
+    "se": 3.13,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.85,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 43.5,
+    "se": 3.15,
+    "uebernommen": false
+   }
+  ],
+  "stark": {
+   "c": 0.1,
+   "rave": 0.05,
+   "bruecke": true,
+   "ausbau": 12
+  },
+  "pur": {
+   "c": 0.7,
+   "rave": -1.0,
+   "bruecke": false,
+   "ausbau": 1
+  }
+ },
+ "kontrolle": {
+  "zeilen": [
+   {
+    "sims": 64,
+    "punkte_stark": 93.5,
+    "se": 1.69,
+    "partien": 200
+   }
+  ],
+  "klein": {
+   "sims": 64,
+   "eroeffnungen": 4,
+   "punkte": [
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zuege": [
+    [
+     11,
+     24,
+     20,
+     10,
+     6,
+     1,
+     2,
+     15,
+     16
+    ],
+    [
+     11,
+     24,
+     1,
+     16,
+     2,
+     12,
+     13,
+     8,
+     9,
+     4,
+     0,
+     15
+    ],
+    [
+     18,
+     12,
+     9,
+     14,
+     13,
+     4,
+     8,
+     3,
+     7,
+     2,
+     6,
+     1,
+     24,
+     0
+    ],
+    [
+     18,
+     12,
+     11,
+     9,
+     21,
+     16,
+     8,
+     13,
+     2,
+     15
+    ],
+    [
+     9,
+     7,
+     4,
+     17,
+     18,
+     19,
+     14,
+     22,
+     23
+    ],
+    [
+     9,
+     7,
+     16,
+     1,
+     4,
+     13,
+     14,
+     23,
+     21,
+     18,
+     19,
+     24,
+     2,
+     6,
+     8,
+     12,
+     22,
+     0
+    ],
+    [
+     15,
+     17,
+     16,
+     4,
+     6,
+     5,
+     3,
+     22,
+     14,
+     20,
+     21,
+     0,
+     12,
+     8,
+     7
+    ],
+    [
+     15,
+     17,
+     12,
+     20,
+     22,
+     18,
+     11,
+     2,
+     19,
+     13,
+     4,
+     9,
+     16,
+     21
+    ]
+   ]
+  }
+ },
+ "training": [
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 5000,
+   "partien": 5025,
+   "positionen": 60223,
+   "lernschritte": 408,
+   "runden": 64,
+   "minuten": 3.29,
+   "sekunden_selbstspiel": 169,
+   "sekunden_lernen": 28,
+   "verlust_politik": 2.415,
+   "verlust_wert": 0.528,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 10000,
+   "partien": 10066,
+   "positionen": 112590,
+   "lernschritte": 816,
+   "runden": 115,
+   "minuten": 5.78,
+   "sekunden_selbstspiel": 295,
+   "sekunden_lernen": 52,
+   "verlust_politik": 2.134,
+   "verlust_wert": 0.343,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 20000,
+   "partien": 20066,
+   "positionen": 214990,
+   "lernschritte": 1616,
+   "runden": 215,
+   "minuten": 9.17,
+   "sekunden_selbstspiel": 465,
+   "sekunden_lernen": 85,
+   "verlust_politik": 1.936,
+   "verlust_wert": 0.209,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 30000,
+   "partien": 30083,
+   "positionen": 317489,
+   "lernschritte": 2416,
+   "runden": 315,
+   "minuten": 13.55,
+   "sekunden_selbstspiel": 685,
+   "sekunden_lernen": 128,
+   "verlust_politik": 1.792,
+   "verlust_wert": 0.126,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 40000,
+   "partien": 40087,
+   "positionen": 420870,
+   "lernschritte": 3224,
+   "runden": 416,
+   "minuten": 17.74,
+   "sekunden_selbstspiel": 896,
+   "sekunden_lernen": 168,
+   "verlust_politik": 1.699,
+   "verlust_wert": 0.066,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 5000,
+   "partien": 5049,
+   "positionen": 59118,
+   "lernschritte": 408,
+   "runden": 63,
+   "minuten": 1.59,
+   "sekunden_selbstspiel": 79,
+   "sekunden_lernen": 16,
+   "verlust_politik": 2.329,
+   "verlust_wert": 0.51,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 10000,
+   "partien": 10053,
+   "positionen": 112288,
+   "lernschritte": 824,
+   "runden": 115,
+   "minuten": 2.94,
+   "sekunden_selbstspiel": 146,
+   "sekunden_lernen": 30,
+   "verlust_politik": 2.075,
+   "verlust_wert": 0.32,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 20000,
+   "partien": 20000,
+   "positionen": 217898,
+   "lernschritte": 1648,
+   "runden": 218,
+   "minuten": 5.61,
+   "sekunden_selbstspiel": 277,
+   "sekunden_lernen": 60,
+   "verlust_politik": 1.904,
+   "verlust_wert": 0.2,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 30000,
+   "partien": 30039,
+   "positionen": 323658,
+   "lernschritte": 2472,
+   "runden": 321,
+   "minuten": 8.45,
+   "sekunden_selbstspiel": 419,
+   "sekunden_lernen": 88,
+   "verlust_politik": 1.768,
+   "verlust_wert": 0.108,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 40000,
+   "partien": 40051,
+   "positionen": 429925,
+   "lernschritte": 3304,
+   "runden": 425,
+   "minuten": 11.45,
+   "sekunden_selbstspiel": 568,
+   "sekunden_lernen": 119,
+   "verlust_politik": 1.687,
+   "verlust_wert": 0.061,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 5000,
+   "partien": 5045,
+   "positionen": 90668,
+   "lernschritte": 624,
+   "runden": 95,
+   "minuten": 7.53,
+   "sekunden_selbstspiel": 243,
+   "sekunden_lernen": 209,
+   "verlust_politik": 2.591,
+   "verlust_wert": 0.809,
+   "verlust_wert_abgerollt": 0.725,
+   "verlust_ende": 0.144,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 10000,
+   "partien": 10001,
+   "positionen": 147276,
+   "lernschritte": 1056,
+   "runden": 149,
+   "minuten": 11.94,
+   "sekunden_selbstspiel": 377,
+   "sekunden_lernen": 339,
+   "verlust_politik": 2.589,
+   "verlust_wert": 0.724,
+   "verlust_wert_abgerollt": 0.586,
+   "verlust_ende": 0.038,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 20000,
+   "partien": 20057,
+   "positionen": 252786,
+   "lernschritte": 1880,
+   "runden": 252,
+   "minuten": 20.36,
+   "sekunden_selbstspiel": 642,
+   "sekunden_lernen": 580,
+   "verlust_politik": 2.379,
+   "verlust_wert": 0.507,
+   "verlust_wert_abgerollt": 0.372,
+   "verlust_ende": 0.013,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 30000,
+   "partien": 30011,
+   "positionen": 355320,
+   "lernschritte": 2680,
+   "runden": 352,
+   "minuten": 24.7,
+   "sekunden_selbstspiel": 772,
+   "sekunden_lernen": 709,
+   "verlust_politik": 2.189,
+   "verlust_wert": 0.296,
+   "verlust_wert_abgerollt": 0.192,
+   "verlust_ende": 0.004,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 40000,
+   "partien": 40110,
+   "positionen": 460744,
+   "lernschritte": 3504,
+   "runden": 455,
+   "minuten": 29.78,
+   "sekunden_selbstspiel": 918,
+   "sekunden_lernen": 869,
+   "verlust_politik": 1.88,
+   "verlust_wert": 0.109,
+   "verlust_wert_abgerollt": 0.065,
+   "verlust_ende": 0.003,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 5000,
+   "partien": 5016,
+   "positionen": 94633,
+   "lernschritte": 664,
+   "runden": 100,
+   "minuten": 5.71,
+   "sekunden_selbstspiel": 182,
+   "sekunden_lernen": 160,
+   "verlust_politik": 2.553,
+   "verlust_wert": 0.863,
+   "verlust_wert_abgerollt": 0.848,
+   "verlust_ende": 0.147,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 10000,
+   "partien": 10041,
+   "positionen": 162284,
+   "lernschritte": 1176,
+   "runden": 164,
+   "minuten": 9.92,
+   "sekunden_selbstspiel": 302,
+   "sekunden_lernen": 293,
+   "verlust_politik": 2.588,
+   "verlust_wert": 0.777,
+   "verlust_wert_abgerollt": 0.674,
+   "verlust_ende": 0.109,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 20000,
+   "partien": 20008,
+   "positionen": 272833,
+   "lernschritte": 2040,
+   "runden": 272,
+   "minuten": 16.68,
+   "sekunden_selbstspiel": 498,
+   "sekunden_lernen": 503,
+   "verlust_politik": 2.451,
+   "verlust_wert": 0.662,
+   "verlust_wert_abgerollt": 0.504,
+   "verlust_ende": 0.033,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 30000,
+   "partien": 30077,
+   "positionen": 385952,
+   "lernschritte": 2928,
+   "runden": 383,
+   "minuten": 23.15,
+   "sekunden_selbstspiel": 674,
+   "sekunden_lernen": 714,
+   "verlust_politik": 2.186,
+   "verlust_wert": 0.464,
+   "verlust_wert_abgerollt": 0.297,
+   "verlust_ende": 0.011,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 40000,
+   "partien": 40096,
+   "positionen": 498112,
+   "lernschritte": 3800,
+   "runden": 492,
+   "minuten": 28.39,
+   "sekunden_selbstspiel": 821,
+   "sekunden_lernen": 882,
+   "verlust_politik": 1.9,
+   "verlust_wert": 0.28,
+   "verlust_wert_abgerollt": 0.169,
+   "verlust_ende": 0.007,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  }
+ ],
+ "duelle": [
+  {
+   "marke": 5000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 93.5,
+   "se": 1.69,
+   "partien": 200,
+   "halbzuege_mittel": 12.02,
+   "sekunden": 14.0,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      7,
+      6,
+      2,
+      1,
+      20,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      6,
+      1,
+      7,
+      3,
+      4,
+      8,
+      9,
+      5,
+      12,
+      13,
+      20,
+      14
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      16,
+      8,
+      13,
+      14,
+      4,
+      3,
+      20,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      8,
+      13,
+      16,
+      11,
+      9,
+      14,
+      15,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "halbzuege_mittel": 10.61,
+   "sekunden": 11.4,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      17,
+      7,
+      20,
+      21,
+      15,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      8,
+      16,
+      13,
+      22,
+      4,
+      17,
+      20,
+      15,
+      7,
+      18,
+      3,
+      14
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      8,
+      4,
+      7,
+      13,
+      16,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      16,
+      11,
+      8,
+      13,
+      4,
+      9,
+      3,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 94.0,
+   "se": 1.63,
+   "partien": 200,
+   "halbzuege_mittel": 11.92,
+   "sekunden": 14.9,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      7,
+      6,
+      2,
+      1,
+      20,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      6,
+      1,
+      7,
+      3,
+      4,
+      8,
+      9,
+      13,
+      12,
+      14,
+      5,
+      0
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      8,
+      16,
+      13,
+      4,
+      3,
+      17,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      8,
+      13,
+      16,
+      11,
+      9,
+      14,
+      15,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "halbzuege_mittel": 10.65,
+   "sekunden": 12.9,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      17,
+      7,
+      20,
+      21,
+      15,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      8,
+      16,
+      13,
+      22,
+      4,
+      23,
+      20,
+      15,
+      7,
+      17
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      8,
+      20,
+      13,
+      16,
+      4,
+      11,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      16,
+      11,
+      8,
+      13,
+      4,
+      9,
+      3,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 94.5,
+   "se": 1.57,
+   "partien": 200,
+   "halbzuege_mittel": 12.13,
+   "sekunden": 57.1,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      7,
+      6,
+      20,
+      21,
+      4,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      6,
+      1,
+      3,
+      7,
+      8,
+      20,
+      12,
+      21,
+      18,
+      17,
+      23,
+      13,
+      14,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      20,
+      9,
+      4,
+      8,
+      3,
+      6,
+      11,
+      7,
+      1,
+      2,
+      5,
+      13,
+      17,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      9,
+      14,
+      20,
+      11,
+      15,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "halbzuege_mittel": 10.92,
+   "sekunden": 50.7,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      8,
+      7,
+      15,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      16,
+      3,
+      8,
+      4,
+      10,
+      1,
+      7,
+      5
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      20,
+      9,
+      4,
+      8,
+      16,
+      3,
+      11,
+      13,
+      17,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      7,
+      16,
+      20,
+      15,
+      8,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 92.5,
+   "se": 1.79,
+   "partien": 200,
+   "halbzuege_mittel": 12.2,
+   "sekunden": 57.7,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      7,
+      6,
+      20,
+      21,
+      4,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      6,
+      1,
+      3,
+      7,
+      8,
+      12,
+      20,
+      13,
+      5,
+      0,
+      15,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      16,
+      4,
+      23,
+      22,
+      17,
+      13
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      9,
+      14,
+      20,
+      11,
+      15,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "halbzuege_mittel": 10.96,
+   "sekunden": 50.7,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      8,
+      7,
+      15,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      16,
+      7,
+      6,
+      1,
+      3,
+      8,
+      15,
+      5,
+      4,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      20,
+      3,
+      16,
+      13,
+      11,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      7,
+      16,
+      20,
+      15,
+      8,
+      14
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 93.5,
+   "se": 1.69,
+   "partien": 200,
+   "halbzuege_mittel": 12.24,
+   "sekunden": 249.1,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      1,
+      7,
+      2,
+      3
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      6,
+      1,
+      4,
+      13,
+      8,
+      12,
+      9,
+      14,
+      5,
+      0
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      16,
+      11,
+      9,
+      4,
+      8,
+      3,
+      7,
+      6,
+      2,
+      1,
+      13,
+      5,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      9,
+      14,
+      15,
+      6,
+      11,
+      7,
+      21,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "halbzuege_mittel": 11.37,
+   "sekunden": 235.7,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      4,
+      7,
+      6,
+      3
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      16,
+      3,
+      4,
+      8,
+      7,
+      6,
+      15,
+      9,
+      12,
+      5
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      16,
+      20,
+      11,
+      17,
+      21,
+      6,
+      7,
+      4,
+      3
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      7,
+      16,
+      20,
+      15,
+      11,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 95.0,
+   "se": 1.51,
+   "partien": 200,
+   "halbzuege_mittel": 12.25,
+   "sekunden": 247.8,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      1,
+      7,
+      2,
+      3
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      16,
+      15,
+      7,
+      5,
+      1,
+      10,
+      0,
+      4,
+      13,
+      6,
+      8,
+      9,
+      14
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      11,
+      7,
+      2,
+      1,
+      10,
+      13,
+      14,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      9,
+      14,
+      15,
+      6,
+      11,
+      7,
+      21,
+      5
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 5000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "halbzuege_mittel": 11.33,
+   "sekunden": 230.6,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      4,
+      7,
+      6,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      16,
+      7,
+      15,
+      1,
+      4,
+      13,
+      3,
+      8,
+      6,
+      9,
+      12,
+      5
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      20,
+      3,
+      17,
+      13,
+      14,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      7,
+      16,
+      20,
+      15,
+      11,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 77.5,
+   "se": 2.5,
+   "partien": 200,
+   "halbzuege_mittel": 13.04,
+   "sekunden": 17.3,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      6,
+      12,
+      7,
+      3,
+      18,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      17,
+      18,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      11,
+      16,
+      8,
+      3,
+      7,
+      2,
+      5,
+      15,
+      6,
+      13,
+      14,
+      17,
+      23,
+      20,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      7,
+      8,
+      11,
+      16,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 96.5,
+   "se": 1.28,
+   "partien": 200,
+   "halbzuege_mittel": 12.02,
+   "sekunden": 15.5,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      4,
+      7,
+      3,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      4,
+      7,
+      8,
+      16,
+      15,
+      12,
+      10,
+      1,
+      5,
+      0,
+      3,
+      13,
+      6,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      11,
+      7,
+      6,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      8,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      9,
+      14,
+      20,
+      11,
+      15,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 80.0,
+   "se": 2.46,
+   "partien": 200,
+   "halbzuege_mittel": 12.9,
+   "sekunden": 16.8,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      5,
+      6,
+      10,
+      20,
+      21,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      7,
+      6,
+      2,
+      1,
+      20,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      11,
+      10,
+      21,
+      17,
+      1,
+      2,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      7,
+      8,
+      11,
+      16,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 97.0,
+   "se": 1.19,
+   "partien": 200,
+   "halbzuege_mittel": 12.37,
+   "sekunden": 16.0,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      4,
+      7,
+      3,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      10,
+      1,
+      4,
+      7,
+      8,
+      12,
+      5,
+      0,
+      3,
+      13,
+      6,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10,
+      5,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      9,
+      14,
+      20,
+      11,
+      15,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 78.5,
+   "se": 2.49,
+   "partien": 200,
+   "halbzuege_mittel": 13.26,
+   "sekunden": 64.9,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      12,
+      21,
+      20,
+      17,
+      3
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      17,
+      18,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      1,
+      2,
+      21,
+      17,
+      11,
+      10,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      20,
+      11,
+      9,
+      4,
+      8,
+      3,
+      7,
+      2,
+      10,
+      1,
+      15,
+      5
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 96.0,
+   "se": 1.36,
+   "partien": 200,
+   "halbzuege_mittel": 12.54,
+   "sekunden": 60.4,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      4,
+      7,
+      3,
+      2,
+      20,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      4,
+      5,
+      9,
+      13,
+      8,
+      16,
+      14,
+      23,
+      15,
+      7,
+      19,
+      12,
+      18,
+      22,
+      21,
+      17,
+      6,
+      1
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      2,
+      1,
+      19,
+      11
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      20,
+      11,
+      15,
+      10,
+      9,
+      14
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 82.0,
+   "se": 2.41,
+   "partien": 200,
+   "halbzuege_mittel": 13.4,
+   "sekunden": 67.0,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      5,
+      6,
+      10,
+      4,
+      1,
+      15,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      22,
+      17,
+      21,
+      10,
+      1,
+      4,
+      23,
+      19,
+      5
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      11,
+      16,
+      9,
+      4,
+      8,
+      3,
+      7,
+      2,
+      5,
+      15,
+      6,
+      1,
+      0,
+      22,
+      23,
+      13,
+      14
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      20,
+      11,
+      9,
+      4,
+      8,
+      3,
+      7,
+      2,
+      10,
+      1,
+      15,
+      5
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 95.5,
+   "se": 1.44,
+   "partien": 200,
+   "halbzuege_mittel": 12.88,
+   "sekunden": 62.9,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      4,
+      7,
+      3,
+      2,
+      20,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      10,
+      1,
+      3,
+      7,
+      8,
+      12,
+      13,
+      22,
+      17,
+      21,
+      23,
+      18,
+      6,
+      5,
+      4,
+      19
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      11,
+      16,
+      9,
+      13,
+      14,
+      4,
+      8,
+      3,
+      7,
+      2,
+      5,
+      15,
+      6,
+      1,
+      0,
+      20,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      4,
+      13,
+      20,
+      11,
+      15,
+      10,
+      9,
+      14
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 79.0,
+   "se": 2.48,
+   "partien": 200,
+   "halbzuege_mittel": 13.47,
+   "sekunden": 287.7,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      5,
+      3,
+      12,
+      7,
+      13,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      17,
+      18,
+      6,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      20,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      16,
+      1,
+      2,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      11,
+      7,
+      4,
+      13,
+      16,
+      9,
+      8,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 94.5,
+   "se": 1.57,
+   "partien": 200,
+   "halbzuege_mittel": 12.55,
+   "sekunden": 256.4,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      7,
+      6,
+      2,
+      1,
+      0,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      16,
+      13,
+      6,
+      1,
+      5,
+      0,
+      10,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      20,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      16,
+      21,
+      17,
+      22,
+      23,
+      2,
+      1,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      8,
+      13,
+      11,
+      16,
+      15,
+      20,
+      17,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 83.0,
+   "se": 2.38,
+   "partien": 200,
+   "halbzuege_mittel": 13.79,
+   "sekunden": 295.5,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      5,
+      1,
+      0,
+      4,
+      6,
+      7,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      22,
+      21,
+      17,
+      15,
+      6,
+      14,
+      23,
+      10,
+      5
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      7,
+      2,
+      5,
+      10,
+      6,
+      1,
+      0,
+      11,
+      13,
+      20,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      16,
+      20,
+      1,
+      2,
+      6,
+      8,
+      13,
+      5,
+      10,
+      9,
+      14,
+      11,
+      7
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 10000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 97.5,
+   "se": 1.1,
+   "partien": 200,
+   "halbzuege_mittel": 13.02,
+   "sekunden": 268.4,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      7,
+      6,
+      2,
+      1,
+      0,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      16,
+      13,
+      6,
+      1,
+      5,
+      0,
+      10,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      7,
+      2,
+      5,
+      1,
+      0,
+      11,
+      6,
+      10,
+      13,
+      20,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      8,
+      13,
+      11,
+      16,
+      15,
+      20,
+      17,
+      14
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 58.0,
+   "se": 1.84,
+   "partien": 200,
+   "halbzuege_mittel": 13.17,
+   "sekunden": 17.6,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      7,
+      3,
+      4,
+      12,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      5,
+      1,
+      0,
+      8,
+      10,
+      7,
+      15
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      2,
+      1,
+      21,
+      17,
+      10,
+      11,
+      19,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      11,
+      16,
+      15,
+      20,
+      9,
+      4,
+      8,
+      3,
+      7,
+      13,
+      2,
+      14
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 76.0,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 12.94,
+   "sekunden": 16.4,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      4,
+      7,
+      3,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      4,
+      7,
+      8,
+      16,
+      17,
+      22,
+      12,
+      21,
+      15
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      11,
+      10,
+      21,
+      17,
+      13,
+      1,
+      2,
+      14,
+      5,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      13,
+      8,
+      11,
+      16,
+      7,
+      15,
+      9,
+      4
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 58.0,
+   "se": 1.84,
+   "partien": 200,
+   "halbzuege_mittel": 13.04,
+   "sekunden": 16.9,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      3,
+      7,
+      12,
+      17,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      22,
+      5,
+      17,
+      10,
+      18,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      2,
+      1,
+      21,
+      17,
+      10,
+      11,
+      19,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      11,
+      7,
+      6,
+      16,
+      9,
+      4,
+      8,
+      3,
+      13,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 79.5,
+   "se": 2.47,
+   "partien": 200,
+   "halbzuege_mittel": 12.96,
+   "sekunden": 16.2,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      4,
+      7,
+      3,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      4,
+      6,
+      7,
+      8,
+      3
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      11,
+      10,
+      21,
+      17,
+      13,
+      22,
+      2,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      13,
+      8,
+      11,
+      16,
+      7,
+      9,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 58.5,
+   "se": 1.89,
+   "partien": 200,
+   "halbzuege_mittel": 13.15,
+   "sekunden": 68.0,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      7,
+      3,
+      4,
+      12,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      17,
+      18,
+      15,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      22,
+      23,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      10,
+      1,
+      5,
+      8,
+      15,
+      20,
+      16,
+      0,
+      2,
+      6,
+      11,
+      7,
+      3,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 80.0,
+   "se": 2.46,
+   "partien": 200,
+   "halbzuege_mittel": 13.62,
+   "sekunden": 71.0,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      3,
+      6,
+      20,
+      21,
+      7,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      4,
+      5,
+      13,
+      16,
+      18,
+      15,
+      9,
+      12,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      2,
+      1,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      7,
+      8,
+      15,
+      11,
+      10,
+      20,
+      16,
+      1,
+      21,
+      6,
+      5,
+      0,
+      2,
+      9
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 58.5,
+   "se": 1.89,
+   "partien": 200,
+   "halbzuege_mittel": 13.14,
+   "sekunden": 64.5,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      3,
+      12,
+      7,
+      20,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      17,
+      12,
+      16,
+      15
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      22,
+      23,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      10,
+      7,
+      5,
+      16,
+      9,
+      4,
+      8,
+      3,
+      13,
+      11,
+      17,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 78.5,
+   "se": 2.49,
+   "partien": 200,
+   "halbzuege_mittel": 13.65,
+   "sekunden": 66.9,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      3,
+      6,
+      20,
+      21,
+      7,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      4,
+      1,
+      8,
+      17,
+      16,
+      7,
+      12
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      2,
+      1,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      7,
+      8,
+      15,
+      2,
+      11,
+      20,
+      16,
+      3,
+      5,
+      21,
+      17,
+      22,
+      23,
+      6,
+      4,
+      9,
+      10,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 59.5,
+   "se": 1.97,
+   "partien": 200,
+   "halbzuege_mittel": 13.13,
+   "sekunden": 263.3,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      7,
+      12,
+      18,
+      3,
+      1,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      17,
+      18,
+      15,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      1,
+      2,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      10,
+      8,
+      15,
+      1,
+      0,
+      5,
+      7,
+      20,
+      16,
+      23,
+      21,
+      19,
+      11,
+      17,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 77.5,
+   "se": 2.5,
+   "partien": 200,
+   "halbzuege_mittel": 14.05,
+   "sekunden": 281.0,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4,
+      13,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      17,
+      18,
+      15,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      2,
+      1,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      11,
+      7,
+      9,
+      4,
+      16,
+      3,
+      8,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 59.0,
+   "se": 1.93,
+   "partien": 200,
+   "halbzuege_mittel": 13.23,
+   "sekunden": 259.6,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      7,
+      5,
+      0,
+      1,
+      4,
+      3,
+      18,
+      6,
+      12,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      17,
+      12,
+      16,
+      15
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      1,
+      2,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      10,
+      7,
+      6,
+      16,
+      9,
+      4,
+      8,
+      3,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 20000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 75.5,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 14.05,
+   "sekunden": 275.2,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4,
+      13,
+      5,
+      1,
+      0,
+      10,
+      6,
+      20,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      17,
+      16,
+      12,
+      13,
+      18,
+      5,
+      1,
+      0,
+      10,
+      6
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      2,
+      1,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      11,
+      7,
+      9,
+      4,
+      16,
+      8,
+      20,
+      10
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 55.0,
+   "se": 1.51,
+   "partien": 200,
+   "halbzuege_mittel": 13.07,
+   "sekunden": 16.7,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      12,
+      3,
+      4,
+      13,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      17,
+      18,
+      15,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      11,
+      10,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      11,
+      16,
+      13,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 67.0,
+   "se": 2.38,
+   "partien": 200,
+   "halbzuege_mittel": 13.42,
+   "sekunden": 17.4,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      5,
+      8,
+      1,
+      15,
+      16,
+      6,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      22,
+      23,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      11,
+      16,
+      2,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 56.0,
+   "se": 1.63,
+   "partien": 200,
+   "halbzuege_mittel": 13.35,
+   "sekunden": 17.2,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      3,
+      12,
+      7,
+      22,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      22,
+      5,
+      17,
+      10,
+      18,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      11,
+      10,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      11,
+      16,
+      13,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 69.5,
+   "se": 2.45,
+   "partien": 200,
+   "halbzuege_mittel": 13.71,
+   "sekunden": 16.0,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      20,
+      21,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      5,
+      10,
+      6,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      22,
+      23,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      11,
+      16,
+      2,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 55.0,
+   "se": 1.51,
+   "partien": 200,
+   "halbzuege_mittel": 13.25,
+   "sekunden": 63.9,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      12,
+      17,
+      20,
+      3,
+      4
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      22,
+      17,
+      21,
+      16
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      1,
+      2,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      7,
+      11,
+      9,
+      4,
+      8,
+      13,
+      14,
+      3,
+      2,
+      10,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 62.5,
+   "se": 2.18,
+   "partien": 200,
+   "halbzuege_mittel": 13.4,
+   "sekunden": 64.2,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      4,
+      7,
+      20,
+      21,
+      3,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      5,
+      8,
+      1,
+      6,
+      10,
+      15,
+      16
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10,
+      13,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      13,
+      14,
+      4,
+      8,
+      3,
+      6,
+      7,
+      11,
+      16,
+      23,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 55.5,
+   "se": 1.57,
+   "partien": 200,
+   "halbzuege_mittel": 13.53,
+   "sekunden": 65.5,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      3,
+      12,
+      7,
+      22,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      3,
+      7,
+      8,
+      12,
+      5,
+      13,
+      6,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      1,
+      2,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      7,
+      8,
+      11,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      2,
+      3
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 63.0,
+   "se": 2.2,
+   "partien": 200,
+   "halbzuege_mittel": 13.66,
+   "sekunden": 66.6,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      4,
+      7,
+      20,
+      21,
+      3,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      5,
+      6,
+      10,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10,
+      13,
+      14,
+      5,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      11,
+      16,
+      2,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 56.0,
+   "se": 1.63,
+   "partien": 200,
+   "halbzuege_mittel": 13.17,
+   "sekunden": 258.5,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      12,
+      17,
+      20,
+      3,
+      4
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      3,
+      7,
+      8,
+      12,
+      13,
+      22,
+      17,
+      21,
+      16
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      1,
+      2,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      22,
+      9,
+      4,
+      8,
+      6,
+      3,
+      23,
+      5,
+      20,
+      24,
+      19,
+      21,
+      17,
+      16,
+      10,
+      11,
+      7
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 61.5,
+   "se": 2.11,
+   "partien": 200,
+   "halbzuege_mittel": 13.49,
+   "sekunden": 263.1,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4,
+      18,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      2,
+      5,
+      8,
+      1,
+      3,
+      15,
+      6,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10,
+      2,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      11,
+      7,
+      9,
+      4,
+      8,
+      3,
+      6,
+      16,
+      2,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 55.0,
+   "se": 1.51,
+   "partien": 200,
+   "halbzuege_mittel": 13.29,
+   "sekunden": 257.1,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      3,
+      12,
+      7,
+      22,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      3,
+      7,
+      8,
+      12,
+      5,
+      13,
+      6,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      1,
+      2,
+      11,
+      10
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      7,
+      2,
+      3,
+      11,
+      9,
+      23,
+      22,
+      8,
+      4,
+      13,
+      14
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 30000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 60.5,
+   "se": 2.05,
+   "partien": 200,
+   "halbzuege_mittel": 13.48,
+   "sekunden": 259.8,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4,
+      18,
+      5,
+      6,
+      10,
+      0,
+      1,
+      20,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      5,
+      6,
+      10,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      11,
+      10,
+      2,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      11,
+      7,
+      9,
+      4,
+      8,
+      3,
+      6,
+      16,
+      2,
+      15
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 53.0,
+   "se": 1.19,
+   "partien": 200,
+   "halbzuege_mittel": 12.88,
+   "sekunden": 14.1,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      12,
+      3,
+      4,
+      22,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      3,
+      7,
+      8,
+      12,
+      5,
+      6,
+      10,
+      13,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      11,
+      10,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      11,
+      16,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 16,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 58.5,
+   "se": 1.89,
+   "partien": 200,
+   "halbzuege_mittel": 13.15,
+   "sekunden": 13.2,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4,
+      6,
+      13,
+      17,
+      18,
+      9,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      5,
+      6,
+      10,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      11,
+      10,
+      22,
+      23,
+      2,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      7,
+      2,
+      5,
+      6,
+      10,
+      11,
+      15,
+      20,
+      16,
+      21,
+      1,
+      17
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 53.5,
+   "se": 1.28,
+   "partien": 200,
+   "halbzuege_mittel": 12.87,
+   "sekunden": 12.0,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      3,
+      12,
+      7,
+      17,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      3,
+      7,
+      8,
+      12,
+      5,
+      13,
+      6,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      11,
+      10,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      11,
+      16,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 16,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 57.0,
+   "se": 1.74,
+   "partien": 200,
+   "halbzuege_mittel": 12.93,
+   "sekunden": 11.1,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      5,
+      7,
+      13,
+      22,
+      17,
+      21,
+      20,
+      6,
+      10,
+      3,
+      4
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      5,
+      6,
+      10,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      11,
+      10,
+      22,
+      23,
+      2,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      7,
+      2,
+      5,
+      6,
+      10,
+      11,
+      15,
+      20,
+      16,
+      21,
+      1,
+      17
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 52.5,
+   "se": 1.1,
+   "partien": 200,
+   "halbzuege_mittel": 12.97,
+   "sekunden": 62.5,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      12,
+      17,
+      20,
+      3,
+      4
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      7,
+      6,
+      16,
+      15,
+      1,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      11,
+      10,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      9,
+      4,
+      7,
+      11,
+      8,
+      13,
+      14,
+      3,
+      2,
+      10,
+      19,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 64,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 57.5,
+   "se": 1.79,
+   "partien": 200,
+   "halbzuege_mittel": 13.24,
+   "sekunden": 64.6,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4,
+      6,
+      13,
+      17,
+      18,
+      9,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      7,
+      6,
+      16,
+      15,
+      1,
+      2
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      11,
+      10,
+      22,
+      23,
+      5,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      11,
+      7,
+      6,
+      16,
+      8,
+      3,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 53.0,
+   "se": 1.19,
+   "partien": 200,
+   "halbzuege_mittel": 12.94,
+   "sekunden": 62.9,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      3,
+      22,
+      7,
+      21,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      5,
+      6,
+      10,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      11,
+      10,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      9,
+      4,
+      7,
+      8,
+      11,
+      20,
+      16,
+      21,
+      17,
+      22,
+      23,
+      2,
+      3
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 64,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 56.0,
+   "se": 1.63,
+   "partien": 200,
+   "halbzuege_mittel": 13.18,
+   "sekunden": 64.4,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4,
+      6,
+      13,
+      17,
+      18,
+      9,
+      22
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      5,
+      6,
+      10,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      11,
+      10,
+      22,
+      23,
+      5,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      11,
+      7,
+      6,
+      16,
+      8,
+      3,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 1,
+   "punkte": 52.0,
+   "se": 0.98,
+   "partien": 200,
+   "halbzuege_mittel": 12.81,
+   "sekunden": 236.1,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      12,
+      17,
+      20,
+      3,
+      4
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      7,
+      6,
+      2,
+      1,
+      16,
+      15
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      10,
+      11,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      9,
+      4,
+      7,
+      22,
+      16,
+      11,
+      8,
+      23,
+      17,
+      13,
+      14,
+      3,
+      2,
+      10,
+      21
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 256,
+   "seed_az": 1,
+   "seed_mz": 2,
+   "punkte": 55.0,
+   "se": 1.51,
+   "partien": 200,
+   "halbzuege_mittel": 13.13,
+   "sekunden": 246.2,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4,
+      6,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      7,
+      6,
+      2,
+      1,
+      16,
+      15
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      11,
+      10,
+      22,
+      23,
+      2,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      11,
+      7,
+      9,
+      4,
+      8,
+      3,
+      6,
+      16,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 1,
+   "punkte": 51.0,
+   "se": 0.7,
+   "partien": 200,
+   "halbzuege_mittel": 12.76,
+   "sekunden": 238.6,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      1,
+      3,
+      12,
+      7,
+      17,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      5,
+      6,
+      10,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      1,
+      2,
+      10,
+      11,
+      22,
+      23
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      15,
+      6,
+      9,
+      23,
+      22,
+      4,
+      7,
+      11,
+      8,
+      3,
+      2,
+      13,
+      14
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    }
+   ]
+  },
+  {
+   "marke": 40000,
+   "sims": 256,
+   "seed_az": 2,
+   "seed_mz": 2,
+   "punkte": 54.5,
+   "se": 1.44,
+   "partien": 200,
+   "halbzuege_mittel": 13.19,
+   "sekunden": 246.0,
+   "beispiele": [
+    {
+     "zuege": [
+      11,
+      24,
+      16,
+      2,
+      8,
+      12,
+      7,
+      3,
+      4,
+      6,
+      13,
+      22,
+      20
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      11,
+      24,
+      20,
+      16,
+      15,
+      2,
+      5,
+      6,
+      10,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "az_ist_rot": false
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      9,
+      4,
+      8,
+      3,
+      6,
+      7,
+      15,
+      20,
+      16,
+      21,
+      17,
+      11,
+      10,
+      22,
+      23,
+      2,
+      1
+     ],
+     "sieger": 0,
+     "az_ist_rot": true
+    },
+    {
+     "zuege": [
+      18,
+      12,
+      11,
+      7,
+      9,
+      4,
+      8,
+      3,
+      6,
+      16,
+      15,
+      20
+     ],
+     "sieger": 1,
+     "az_ist_rot": false
+    }
+   ]
+  }
+ ],
+ "gegen_uct": [
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.0,
+   "se": 0.7,
+   "partien": 200,
+   "halbzuege_mittel": 11.18
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "halbzuege_mittel": 11.21
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.24
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.0,
+   "se": 0.7,
+   "partien": 200,
+   "halbzuege_mittel": 11.22
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.15
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.2
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.28
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "halbzuege_mittel": 11.29
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.27
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.15
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 75.5,
+   "se": 3.29,
+   "partien": 200,
+   "halbzuege_mittel": 13.18
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 95.5,
+   "se": 1.44,
+   "partien": 200,
+   "halbzuege_mittel": 11.2
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 98.5,
+   "se": 0.86,
+   "partien": 200,
+   "halbzuege_mittel": 11.38
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 98.5,
+   "se": 0.86,
+   "partien": 200,
+   "halbzuege_mittel": 11.31
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "halbzuege_mittel": 11.3
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 21.0,
+   "se": 3.03,
+   "partien": 200,
+   "halbzuege_mittel": 13.99
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 81.5,
+   "se": 2.81,
+   "partien": 200,
+   "halbzuege_mittel": 12.73
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 96.5,
+   "se": 1.28,
+   "partien": 200,
+   "halbzuege_mittel": 11.45
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.0,
+   "se": 0.7,
+   "partien": 200,
+   "halbzuege_mittel": 11.54
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 98.5,
+   "se": 0.86,
+   "partien": 200,
+   "halbzuege_mittel": 11.41
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 76.5,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 11.94
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 77.0,
+   "se": 2.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.96
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 78.0,
+   "se": 2.49,
+   "partien": 200,
+   "halbzuege_mittel": 11.95
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 80.0,
+   "se": 2.46,
+   "partien": 200,
+   "halbzuege_mittel": 11.9
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 78.0,
+   "se": 2.49,
+   "partien": 200,
+   "halbzuege_mittel": 11.94
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 74.5,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 11.96
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 75.5,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 12.29
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 78.0,
+   "se": 2.49,
+   "partien": 200,
+   "halbzuege_mittel": 11.94
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 79.0,
+   "se": 2.48,
+   "partien": 200,
+   "halbzuege_mittel": 11.98
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 76.0,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 11.93
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 27.5,
+   "se": 3.13,
+   "partien": 200,
+   "halbzuege_mittel": 12.32
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 65.0,
+   "se": 2.8,
+   "partien": 200,
+   "halbzuege_mittel": 12.06
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 73.0,
+   "se": 2.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.94
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 76.0,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 12.09
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 77.5,
+   "se": 2.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.99
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 1.0,
+   "se": 0.7,
+   "partien": 200,
+   "halbzuege_mittel": 12.94
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 28.0,
+   "se": 2.87,
+   "partien": 200,
+   "halbzuege_mittel": 12.74
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 65.0,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 12.22
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 76.0,
+   "se": 2.61,
+   "partien": 200,
+   "halbzuege_mittel": 12.22
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 75.5,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 12.15
+  }
+ ],
+ "ohne_suche": [
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 98.0,
+   "se": 0.98,
+   "partien": 200,
+   "halbzuege_mittel": 10.96
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 98.5,
+   "se": 0.86,
+   "partien": 200,
+   "halbzuege_mittel": 11.12
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 97.5,
+   "se": 1.1,
+   "partien": 200,
+   "halbzuege_mittel": 11.12
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.03
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 10.99
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 96.5,
+   "se": 1.28,
+   "partien": 200,
+   "halbzuege_mittel": 10.95
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 98.5,
+   "se": 0.86,
+   "partien": 200,
+   "halbzuege_mittel": 11.05
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 98.0,
+   "se": 0.98,
+   "partien": 200,
+   "halbzuege_mittel": 11.08
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 10.96
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 10.96
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 43.0,
+   "se": 3.69,
+   "partien": 200,
+   "halbzuege_mittel": 15.43
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 90.0,
+   "se": 2.01,
+   "partien": 200,
+   "halbzuege_mittel": 11.52
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 95.5,
+   "se": 1.44,
+   "partien": 200,
+   "halbzuege_mittel": 11.2
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 96.5,
+   "se": 1.28,
+   "partien": 200,
+   "halbzuege_mittel": 11.29
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 99.0,
+   "se": 0.7,
+   "partien": 200,
+   "halbzuege_mittel": 11.15
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 16.0,
+   "se": 2.34,
+   "partien": 200,
+   "halbzuege_mittel": 13.91
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 48.5,
+   "se": 2.97,
+   "partien": 200,
+   "halbzuege_mittel": 13.28
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 89.0,
+   "se": 2.08,
+   "partien": 200,
+   "halbzuege_mittel": 12.11
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 95.0,
+   "se": 1.51,
+   "partien": 200,
+   "halbzuege_mittel": 11.7
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "pur",
+   "punkte": 97.0,
+   "se": 1.19,
+   "partien": 200,
+   "halbzuege_mittel": 11.4
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 66.0,
+   "se": 2.74,
+   "partien": 200,
+   "halbzuege_mittel": 11.75
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 69.5,
+   "se": 2.65,
+   "partien": 200,
+   "halbzuege_mittel": 11.86
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 73.0,
+   "se": 2.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.79
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 75.5,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 11.96
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 75.0,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 11.92
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 61.0,
+   "se": 2.71,
+   "partien": 200,
+   "halbzuege_mittel": 11.61
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 68.0,
+   "se": 2.71,
+   "partien": 200,
+   "halbzuege_mittel": 12.0
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 73.5,
+   "se": 2.61,
+   "partien": 200,
+   "halbzuege_mittel": 11.93
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 77.0,
+   "se": 2.5,
+   "partien": 200,
+   "halbzuege_mittel": 11.96
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 75.0,
+   "se": 2.51,
+   "partien": 200,
+   "halbzuege_mittel": 11.95
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 17.5,
+   "se": 2.5,
+   "partien": 200,
+   "halbzuege_mittel": 12.54
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 51.0,
+   "se": 2.93,
+   "partien": 200,
+   "halbzuege_mittel": 11.75
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 69.0,
+   "se": 2.73,
+   "partien": 200,
+   "halbzuege_mittel": 12.23
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 73.0,
+   "se": 2.7,
+   "partien": 200,
+   "halbzuege_mittel": 12.03
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 74.0,
+   "se": 2.7,
+   "partien": 200,
+   "halbzuege_mittel": 12.0
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 2.0,
+   "se": 0.98,
+   "partien": 200,
+   "halbzuege_mittel": 13.44
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 10.0,
+   "se": 2.25,
+   "partien": 200,
+   "halbzuege_mittel": 12.81
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 51.0,
+   "se": 3.33,
+   "partien": 200,
+   "halbzuege_mittel": 12.29
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 64.0,
+   "se": 2.67,
+   "partien": 200,
+   "halbzuege_mittel": 12.07
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 1,
+   "sims_uct": 64,
+   "gegner": "stark",
+   "punkte": 70.0,
+   "se": 2.75,
+   "partien": 200,
+   "halbzuege_mittel": 12.2
+  }
+ ],
+ "modell": [
+  {
+   "seed": 1,
+   "marke": 5000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 5343,
+   "ende_erkannt": [
+    65.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.15,
+    4943
+   ],
+   "sieger_richtig": [
+    98.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.06,
+    4943
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 5343,
+   "ende_erkannt": [
+    64.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    97.51,
+    4143
+   ],
+   "sieger_richtig": [
+    96.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.02,
+    4143
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 5343,
+   "ende_erkannt": [
+    54.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    95.9,
+    3343
+   ],
+   "sieger_richtig": [
+    92.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.04,
+    3343
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 4339,
+   "ende_erkannt": [
+    91.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.95,
+    3939
+   ],
+   "sieger_richtig": [
+    99.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.03,
+    3939
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 4339,
+   "ende_erkannt": [
+    93.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.46,
+    3139
+   ],
+   "sieger_richtig": [
+    98.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.02,
+    3139
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 4339,
+   "ende_erkannt": [
+    93.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.25,
+    2339
+   ],
+   "sieger_richtig": [
+    96.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.03,
+    2339
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 4279,
+   "ende_erkannt": [
+    100.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.85,
+    3879
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.05,
+    3879
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 4279,
+   "ende_erkannt": [
+    100.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.48,
+    3079
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.03,
+    3079
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 4279,
+   "ende_erkannt": [
+    99.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.33,
+    2279
+   ],
+   "sieger_richtig": [
+    99.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.07,
+    2279
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 4274,
+   "ende_erkannt": [
+    99.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    3874
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.02,
+    3874
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 4274,
+   "ende_erkannt": [
+    99.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    3074
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.01,
+    3074
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 4274,
+   "ende_erkannt": [
+    99.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.74,
+    2274
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.01,
+    2274
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 40000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 4371,
+   "ende_erkannt": [
+    100.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.97,
+    3971
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.01,
+    3971
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 40000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 4371,
+   "ende_erkannt": [
+    100.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.97,
+    3171
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.01,
+    3171
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 40000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 4371,
+   "ende_erkannt": [
+    100.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    2371
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.01,
+    2371
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 6030,
+   "ende_erkannt": [
+    38.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.98,
+    5630
+   ],
+   "sieger_richtig": [
+    89.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.75,
+    5630
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 6030,
+   "ende_erkannt": [
+    1.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    4830
+   ],
+   "sieger_richtig": [
+    77.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.8,
+    4830
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 6030,
+   "ende_erkannt": [
+    1.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    4030
+   ],
+   "sieger_richtig": [
+    68.75,
+    400
+   ],
+   "anteil_belegt": [
+    1.47,
+    4030
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 4631,
+   "ende_erkannt": [
+    90.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.25,
+    4231
+   ],
+   "sieger_richtig": [
+    98.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.06,
+    4231
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 4631,
+   "ende_erkannt": [
+    83.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    94.55,
+    3431
+   ],
+   "sieger_richtig": [
+    96.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.19,
+    3431
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 4631,
+   "ende_erkannt": [
+    79.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    92.55,
+    2631
+   ],
+   "sieger_richtig": [
+    94.0,
+    400
+   ],
+   "anteil_belegt": [
+    1.03,
+    2631
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 4762,
+   "ende_erkannt": [
+    98.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.72,
+    4362
+   ],
+   "sieger_richtig": [
+    98.75,
+    400
+   ],
+   "anteil_belegt": [
+    0.06,
+    4362
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 4762,
+   "ende_erkannt": [
+    97.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.96,
+    3562
+   ],
+   "sieger_richtig": [
+    99.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.03,
+    3562
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 4762,
+   "ende_erkannt": [
+    97.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.59,
+    2762
+   ],
+   "sieger_richtig": [
+    98.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.03,
+    2762
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 4888,
+   "ende_erkannt": [
+    99.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    4488
+   ],
+   "sieger_richtig": [
+    99.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.05,
+    4488
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 4888,
+   "ende_erkannt": [
+    99.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.89,
+    3688
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.08,
+    3688
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 4888,
+   "ende_erkannt": [
+    99.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    2888
+   ],
+   "sieger_richtig": [
+    99.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.03,
+    2888
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 40000,
+   "daten": "eigene",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 4713,
+   "ende_erkannt": [
+    99.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    4313
+   ],
+   "sieger_richtig": [
+    99.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.07,
+    4313
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 40000,
+   "daten": "eigene",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 4713,
+   "ende_erkannt": [
+    99.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    3513
+   ],
+   "sieger_richtig": [
+    99.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.07,
+    3513
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 40000,
+   "daten": "eigene",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 4713,
+   "ende_erkannt": [
+    98.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    100.0,
+    2713
+   ],
+   "sieger_richtig": [
+    99.75,
+    400
+   ],
+   "anteil_belegt": [
+    0.09,
+    2713
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    71.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.32,
+    8127
+   ],
+   "sieger_richtig": [
+    99.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.17,
+    8127
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    68.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.99,
+    7327
+   ],
+   "sieger_richtig": [
+    97.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.08,
+    7327
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    61.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.67,
+    6527
+   ],
+   "sieger_richtig": [
+    94.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.15,
+    6527
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    91.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.79,
+    8127
+   ],
+   "sieger_richtig": [
+    98.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.08,
+    8127
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    88.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.41,
+    7327
+   ],
+   "sieger_richtig": [
+    99.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.05,
+    7327
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    86.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.67,
+    6527
+   ],
+   "sieger_richtig": [
+    95.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.08,
+    6527
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    96.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.86,
+    8127
+   ],
+   "sieger_richtig": [
+    99.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.37,
+    8127
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    97.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.39,
+    7327
+   ],
+   "sieger_richtig": [
+    99.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.23,
+    7327
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    95.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.58,
+    6527
+   ],
+   "sieger_richtig": [
+    97.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.24,
+    6527
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    97.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.83,
+    8127
+   ],
+   "sieger_richtig": [
+    99.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.18,
+    8127
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    97.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.65,
+    7327
+   ],
+   "sieger_richtig": [
+    99.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.05,
+    7327
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    96.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.19,
+    6527
+   ],
+   "sieger_richtig": [
+    99.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.05,
+    6527
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 40000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    97.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.82,
+    8127
+   ],
+   "sieger_richtig": [
+    97.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.15,
+    8127
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 40000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    95.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.48,
+    7327
+   ],
+   "sieger_richtig": [
+    97.75,
+    400
+   ],
+   "anteil_belegt": [
+    0.08,
+    7327
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 40000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8527,
+   "ende_erkannt": [
+    93.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.77,
+    6527
+   ],
+   "sieger_richtig": [
+    96.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.08,
+    6527
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    43.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.69,
+    8124
+   ],
+   "sieger_richtig": [
+    82.0,
+    400
+   ],
+   "anteil_belegt": [
+    1.16,
+    8124
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    11.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.99,
+    7324
+   ],
+   "sieger_richtig": [
+    70.75,
+    400
+   ],
+   "anteil_belegt": [
+    1.12,
+    7324
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    5.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.97,
+    6524
+   ],
+   "sieger_richtig": [
+    64.25,
+    400
+   ],
+   "anteil_belegt": [
+    2.1,
+    6524
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    89.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.55,
+    8124
+   ],
+   "sieger_richtig": [
+    96.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.27,
+    8124
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    77.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    97.84,
+    7324
+   ],
+   "sieger_richtig": [
+    94.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.39,
+    7324
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    65.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    96.7,
+    6524
+   ],
+   "sieger_richtig": [
+    88.0,
+    400
+   ],
+   "anteil_belegt": [
+    1.79,
+    6524
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    89.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.5,
+    8124
+   ],
+   "sieger_richtig": [
+    98.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.21,
+    8124
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    89.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.98,
+    7324
+   ],
+   "sieger_richtig": [
+    97.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.07,
+    7324
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    84.5,
+    400
+   ],
+   "kein_fehlalarm": [
+    98.5,
+    6524
+   ],
+   "sieger_richtig": [
+    91.75,
+    400
+   ],
+   "anteil_belegt": [
+    0.09,
+    6524
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    95.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.73,
+    8124
+   ],
+   "sieger_richtig": [
+    100.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.15,
+    8124
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    90.25,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.78,
+    7324
+   ],
+   "sieger_richtig": [
+    99.75,
+    400
+   ],
+   "anteil_belegt": [
+    0.08,
+    7324
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    86.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.63,
+    6524
+   ],
+   "sieger_richtig": [
+    97.25,
+    400
+   ],
+   "anteil_belegt": [
+    0.11,
+    6524
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 40000,
+   "daten": "zufall",
+   "k": 1,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    94.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.91,
+    8124
+   ],
+   "sieger_richtig": [
+    98.75,
+    400
+   ],
+   "anteil_belegt": [
+    0.18,
+    8124
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 40000,
+   "daten": "zufall",
+   "k": 3,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    90.0,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.73,
+    7324
+   ],
+   "sieger_richtig": [
+    97.0,
+    400
+   ],
+   "anteil_belegt": [
+    0.14,
+    7324
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 40000,
+   "daten": "zufall",
+   "k": 5,
+   "partien": 400,
+   "stellungen": 8524,
+   "ende_erkannt": [
+    83.75,
+    400
+   ],
+   "kein_fehlalarm": [
+    99.52,
+    6524
+   ],
+   "sieger_richtig": [
+    93.5,
+    400
+   ],
+   "anteil_belegt": [
+    0.16,
+    6524
+   ]
+  }
+ ],
+ "zeiten": [
+  {
+   "verfahren": "az",
+   "sims": 16,
+   "median_s": 0.0099,
+   "max_s": 0.016,
+   "stellungen": 22
+  },
+  {
+   "verfahren": "az",
+   "sims": 64,
+   "median_s": 0.0468,
+   "max_s": 0.1527,
+   "stellungen": 22
+  },
+  {
+   "verfahren": "az",
+   "sims": 256,
+   "median_s": 0.1714,
+   "max_s": 0.2989,
+   "stellungen": 22
+  },
+  {
+   "verfahren": "mz",
+   "sims": 16,
+   "median_s": 0.0123,
+   "max_s": 0.0188,
+   "stellungen": 22
+  },
+  {
+   "verfahren": "mz",
+   "sims": 64,
+   "median_s": 0.0391,
+   "max_s": 0.0655,
+   "stellungen": 22
+  },
+  {
+   "verfahren": "mz",
+   "sims": 256,
+   "median_s": 0.1506,
+   "max_s": 0.1755,
+   "stellungen": 22
+  },
+  {
+   "verfahren": "uct_stark",
+   "sims": 16,
+   "median_s": 0.0008,
+   "max_s": 0.0014,
+   "stellungen": 22
+  },
+  {
+   "verfahren": "uct_stark",
+   "sims": 64,
+   "median_s": 0.003,
+   "max_s": 0.0048,
+   "stellungen": 22
+  },
+  {
+   "verfahren": "uct_stark",
+   "sims": 256,
+   "median_s": 0.0172,
+   "max_s": 0.0255,
+   "stellungen": 22
+  }
+ ],
+ "faktor": [
+  {
+   "verfahren": "az",
+   "sims": 64,
+   "sims_uct": 590,
+   "netz_s": 0.0355,
+   "uct_s": 0.0382,
+   "stellungen": 22
+  },
+  {
+   "verfahren": "mz",
+   "sims": 64,
+   "sims_uct": 600,
+   "netz_s": 0.0333,
+   "uct_s": 0.0378,
+   "stellungen": 22
+  }
+ ],
+ "zeitgleich": [
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 52.5,
+   "se": 1.79,
+   "partien": 200,
+   "halbzuege_mittel": 12.8
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 58.5,
+   "se": 1.89,
+   "partien": 200,
+   "halbzuege_mittel": 12.72
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 59.0,
+   "se": 1.93,
+   "partien": 200,
+   "halbzuege_mittel": 12.84
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 60.5,
+   "se": 2.05,
+   "partien": 200,
+   "halbzuege_mittel": 12.65
+  },
+  {
+   "verfahren": "az",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 60.0,
+   "se": 2.01,
+   "partien": 200,
+   "halbzuege_mittel": 12.66
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 53.5,
+   "se": 1.63,
+   "partien": 200,
+   "halbzuege_mittel": 12.59
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 58.5,
+   "se": 1.89,
+   "partien": 200,
+   "halbzuege_mittel": 12.99
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 60.0,
+   "se": 2.01,
+   "partien": 200,
+   "halbzuege_mittel": 12.77
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 59.5,
+   "se": 1.97,
+   "partien": 200,
+   "halbzuege_mittel": 12.65
+  },
+  {
+   "verfahren": "az",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 590,
+   "gegner": "stark",
+   "punkte": 60.0,
+   "se": 2.01,
+   "partien": 200,
+   "halbzuege_mittel": 12.64
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 8.5,
+   "se": 1.89,
+   "partien": 200,
+   "halbzuege_mittel": 12.2
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 33.5,
+   "se": 2.47,
+   "partien": 200,
+   "halbzuege_mittel": 13.04
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 51.5,
+   "se": 1.94,
+   "partien": 200,
+   "halbzuege_mittel": 12.99
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 57.5,
+   "se": 1.79,
+   "partien": 200,
+   "halbzuege_mittel": 13.09
+  },
+  {
+   "verfahren": "mz",
+   "seed": 1,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 59.5,
+   "se": 1.97,
+   "partien": 200,
+   "halbzuege_mittel": 12.79
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 5000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 0.5,
+   "se": 0.5,
+   "partien": 200,
+   "halbzuege_mittel": 12.46
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 10000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 9.0,
+   "se": 1.93,
+   "partien": 200,
+   "halbzuege_mittel": 12.79
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 20000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 40.5,
+   "se": 2.43,
+   "partien": 200,
+   "halbzuege_mittel": 13.01
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 30000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 51.0,
+   "se": 1.88,
+   "partien": 200,
+   "halbzuege_mittel": 13.15
+  },
+  {
+   "verfahren": "mz",
+   "seed": 2,
+   "marke": 40000,
+   "sims": 64,
+   "sims_uct": 600,
+   "gegner": "stark",
+   "punkte": 55.0,
+   "se": 1.95,
+   "partien": 200,
+   "halbzuege_mittel": 12.98
+  }
+ ]
+}
