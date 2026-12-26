@@ -59,6 +59,17 @@ Weiter unten: **Von Hand: ein gedachter Zustand nach Partieende**, die Experimen
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/regeln-selbst-lernen-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Eine Baumsuche probiert Zugfolgen in Gedanken aus, bevor sie zieht. Dafür muss sie wissen, was ein Zug bewirkt. **AlphaZero** hat dafür die Spielregeln. **MuZero** bekommt sie beim Vorausdenken nicht und lernt selbst ein **Modell**: Aus einer gedachten Lage und einem Zug macht es die nächste gedachte Lage. Vorgegeben bleiben unter anderem die Form des Bretts, der Wechsel der Spieler und am echten Brett die freien Felder. Beide lernen nur aus Partien gegen sich selbst. Die Demo zeigt am Brettspiel Hex, welche Züge das Modell in gedachten Lagen vorschlagen würde, und wie sich der Abstand zwischen beiden mit mehr Übung verändert. Die beiden Verfahren unterscheiden sich nicht nur in den Regeln.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/regeln-selbst-lernen-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert MuZero an Hex", expanded=True):
     st.markdown(
         f"""
@@ -252,6 +263,26 @@ st.markdown("---")
 # --- Mathematik -----------------------------------------------------------------------------------------------------------------------------
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/regeln-selbst-lernen-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben ist ein Brett, gesucht ist ein Zug. AlphaZero baut den Suchbaum mit den echten Stellungen, MuZero mit gedachten Zuständen $s_k$, die ein gelerntes Modell liefert.
+
+| Symbol | Bedeutung |
+|---|---|
+| $o$ | das echte Brett (Sicht des Spielers am Zug) |
+| $s_k$ | gedachter Zustand nach $k$ gedachten Zügen |
+| $a_k$ | gedachter Zug |
+| $h$, $g$, $f$ | Darstellung, Dynamik, Vorhersage (drei Netze) |
+| $p_k$, $v_k$, $e_k$ | Zugbewertung, Bewertung, „zu Ende“ aus $s_k$ |
+| $\pi_k$ | Besuchsanteile der Suche in der echten Partie, $k$ Züge später |
+| $z_k$ | Ausgang aus Sicht des nach $k$ Zügen Ziehenden, $+1$ oder $-1$ |
+| $K$ | Schritte, die im Training abgerollt werden |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/regeln-selbst-lernen-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Lesehilfe.** Gegeben: ein Brett. Gesucht: ein Zug. AlphaZero baut den Suchbaum mit den echten Stellungen, MuZero mit gedachten Zuständen.
